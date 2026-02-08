@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Personal portfolio" />
+    <title>Portfolio</title>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <h1> Thabisa Biyela</h1>
+        <p>Junior Software Developer</p>
+        <button id="theme-toggle">Toggle Dark Mode</button>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I am an IT student learning software development and building real-world projects.</p>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div id="projects-container">
+                <article class="card">
+                    <h3>Project One</h3>
+                    <p>Brief description of project one.</p>
+                </article>
+                <article class="card">
+                    <h3>Project Two</h3>
+                    <p>Brief description of project two.</p>
+                </article>
+                <article class="card">
+                    <h3>Project Three</h3>
+                    <p>Brief description of project three.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:biyela.thabisa234@gmail.com">biyela.thabisa234@gmail.com</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <div style="max-width:1000px;margin:0 auto;text-align:center;">
+            <small>&copy; <span id="year"></span> Your Name. All rights reserved.</small>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+    <script src="main.js"></script>
+</body>
+</html>
