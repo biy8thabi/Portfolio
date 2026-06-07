@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Projects — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+ 
+<nav>
+  <a class="nav-logo" href="index.html">T.O.B<span>.</span></a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html" class="active">Work</a></li>
+      <li><a href="index.html#chatbot">Chat</a></li>
+    </ul>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    <a class="nav-cta" href="#">Hire me</a>
+  </div>
+</nav>
+ 
+<!-- PAGE HEADER -->
+<section class="page-header">
+  <div class="page-header-grid"></div>
+  <div class="page-header-inner">
+    <div class="page-label">Selected work</div>
+    <h1>Things I've<br/><span class="outline">Built</span> &amp; Shipped.</h1>
+    <p class="page-header-sub">A collection of projects across web development, data, networking, and cloud — built while studying and experimenting.</p>
+  </div>
+</section>
+ 
+<!-- FILTERS -->
+<div class="filters">
+  <span class="filter-label">Filter</span>
+  <button class="filter-btn active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="python">Python</button>
+  <button class="filter-btn" data-filter="java">Java</button>
+  <button class="filter-btn" data-filter="c++">C++</button>
+  <button class="filter-btn" data-filter="php">PHP</button>
+  <button class="filter-btn" data-filter="mysql">MySQL</button>
+</div>
+ 
+<!-- BENTO GRID -->
+<div class="bento" id="bentoGrid">
+ 
+  <!-- Card 1 — large featured -->
+  <div class="project-card card-1" data-tags="web,data" data-id="0">
+    <div class="card-visual vis-indigo">
+      <div class="vis-pattern"></div>
+      <span class="vis-icon">🛒</span>
+    </div>
+    <div class="card-status status-live">Live</div>
+    <div class="card-arrow">→</div>
+    <div class="card-body">
+      <div class="card-year">2024</div>
+      <div class="card-title">E-Commerce Dashboard</div>
+      <div class="card-desc">Full-stack storefront with real-time inventory management, order tracking, and an analytics dashboard.</div>
+      <div class="card-tags">
+        <span class="card-tag">React</span>
+        <span class="card-tag">Django</span>
+        <span class="card-tag">PostgreSQL</span>
+      </div>
+    </div>
+  </div>
+ 
+  <!-- Card 2 — wide -->
+  <div class="project-card card-2" data-tags="cloud,web" data-id="1">
+    <div class="card-visual vis-blue">
+      <div class="vis-pattern"></div>
+      <span class="vis-icon">☁️</span>
+    </div>
+    <div class="card-status status-wip">WIP</div>
+    <div class="card-arrow">→</div>
+    <div class="card-body">
+      <div class="card-year">2025</div>
+      <div class="card-title">Cloud File Storage App</div>
+      <div class="card-desc">Dropbox-style file storage deployed on AWS S3 with a React frontend and Lambda functions for processing.</div>
+      <div class="card-tags">
+        <span class="card-tag">AWS S3</span>
+        <span class="card-tag">Lambda</span>
+        <span class="card-tag">React</span>
+      </div>
+    </div>
+  </div>
+ 
+  <!-- Card 3 -->
+  <div class="project-card card-3" data-tags="data" data-id="2">
+    <div class="card-visual vis-teal">
+      <div class="vis-pattern"></div>
+      <span class="vis-icon">📊</span>
+    </div>
+    <div class="card-status status-live">Live</div>
+    <div class="card-arrow">→</div>
+    <div class="card-body">
+      <div class="card-year">2024</div>
+      <div class="card-title">Student Grade Analyser</div>
+      <div class="card-desc">Python tool that parses CSV exports from an LMS, generates visual grade distribution reports and trend charts.</div>
+      <div class="card-tags">
+        <span class="card-tag">Python</span>
+        <span class="card-tag">Pandas</span>
+        <span class="card-tag">Matplotlib</span>
+      </div>
+    </div>
+  </div>
+ 
+  <!-- Card 4 — narrow -->
+  <div class="project-card card-4" data-tags="network" data-id="3">
+    <div class="card-visual vis-amber">
+      <div class="vis-pattern"></div>
+      <span class="vis-icon">🔌</span>
+    </div>
+    <div class="card-status status-live">Live</div>
+    <div class="card-arrow">→</div>
+    <div class="card-body">
+      <div class="card-year">2023</div>
+      <div class="card-title">LAN Monitor</div>
+    </div>
+  </div>
+ 
+  <!-- Card 5 — wide bottom -->
+  <div class="project-card card-5" data-tags="security,web" data-id="4">
+    <div class="card-visual vis-rose">
+      <div class="vis-pattern"></div>
+      <span class="vis-icon">🔐</span>
+    </div>
+    <div class="card-status status-concept">Concept</div>
+    <div class="card-arrow">→</div>
+    <div class="card-body">
+      <div class="card-year">2025</div>
+      <div class="card-title">Password Vault CLI</div>
+      <div class="card-desc">Terminal-based encrypted password manager using AES-256. Stores credentials locally with master-password authentication.</div>
+      <div class="card-tags">
+        <span class="card-tag">Python</span>
+        <span class="card-tag">Cryptography</span>
+        <span class="card-tag">SQLite</span>
+      </div>
+    </div>
+  </div>
+ 
+  <!-- Card 6 -->
+  <div class="project-card card-6" data-tags="web" data-id="5">
+    <div class="card-visual vis-purple">
+      <div class="vis-pattern"></div>
+      <span class="vis-icon">📝</span>
+    </div>
+    <div class="card-status status-live">Live</div>
+    <div class="card-arrow">→</div>
+    <div class="card-body">
+      <div class="card-year">2023</div>
+      <div class="card-title">Study Planner App</div>
+      <div class="card-desc">Task and timetable planner built for students. Drag-and-drop scheduling with reminders.</div>
+      <div class="card-tags">
+        <span class="card-tag">Vue.js</span>
+        <span class="card-tag">Firebase</span>
+      </div>
+    </div>
+  </div>
+ 
+  <!-- Card 7 -->
+  <div class="project-card card-7" data-tags="data,cloud" data-id="6">
+    <div class="card-visual vis-green">
+      <div class="vis-pattern"></div>
+      <span class="vis-icon">🤖</span>
+    </div>
+    <div class="card-status status-wip">WIP</div>
+    <div class="card-arrow">→</div>
+    <div class="card-body">
+      <div class="card-year">2025</div>
+      <div class="card-title">ML Price Predictor</div>
+      <div class="card-desc">Scikit-learn regression model predicting used laptop prices from scraped marketplace data.</div>
+      <div class="card-tags">
+        <span class="card-tag">Python</span>
+        <span class="card-tag">Scikit-learn</span>
+      </div>
+    </div>
+  </div>
+ 
+  <!-- Card 8 — narrow -->
+  <div class="project-card card-8" data-tags="network,security" data-id="7">
+    <div class="card-visual vis-cyan">
+      <div class="vis-pattern"></div>
+      <span class="vis-icon">🕵️</span>
+    </div>
+    <div class="card-status status-concept">Concept</div>
+    <div class="card-arrow">→</div>
+    <div class="card-body">
+      <div class="card-year">2025</div>
+      <div class="card-title">Port Scanner</div>
+    </div>
+  </div>
+ 
+</div>
+ 
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="modal">
+    <div class="modal-visual" id="modalVisual">
+      <div class="vis-pattern"></div>
+      <button class="modal-close" id="modalClose">✕</button>
+      <span id="modalIcon" style="font-size:4rem;position:relative;z-index:1"></span>
+    </div>
+    <div class="modal-body">
+      <div class="modal-meta">
+        <span class="modal-year" id="modalYear"></span>
+        <span class="card-status" id="modalStatus"></span>
+      </div>
+      <div class="modal-title" id="modalTitle"></div>
+      <div class="modal-desc" id="modalDesc"></div>
+      <div class="modal-tags" id="modalTags"></div>
+      <div class="modal-actions">
+        <a class="modal-btn primary" href="#" id="modalLiveBtn">View live ↗</a>
+        <a class="modal-btn ghost" href="#" id="modalGithubBtn">GitHub</a>
+      </div>
+    </div>
+  </div>
+</div>
+ 
+<footer>
+  <p>© 2026 Thabisa. Built with caffeine.</p>
+  <div class="social-links">
+   <a href="https://github.com/biy8thabi" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a href="https://linkedin.com/in/thabisa-biyela" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="mailto:biyela.thabisa234@gmail.com">Email</a>
+  </div>
+
+  <script src="main.js"></script>
+
+</footer>

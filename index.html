@@ -5,52 +5,156 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="description" content="Personal portfolio" />
     <title>Portfolio</title>
-
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet"/>
     <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
-    <header>
-        <h1> Thabisa Biyela</h1>
-        <p>Junior Software Developer</p>
-        <button id="theme-toggle">Toggle Dark Mode</button>
-    </header>
+
+    <nav>
+        <a class="nav-logo" href="#">T.O.B<span>.</span></a>
+        <div class="nav-right">
+            <ul class="nav-links">
+            <li><a href="projects.html">Work</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#chatbot">Chat</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+            <a class="nav-cta" href="#">Hire me</a>
+        </div>
+    </nav>
+<section class="hero">
+  <div class="hero-grid-bg"></div>
+  <div class="hero-tag">Available for internships &amp; projects</div>
+  <h1>
+    IT Student<br/>
+    <span class="outline">Building</span>&nbsp;<span class="accent-word">Digital</span><br/>
+    Experiences.
+  </h1>
+  <p class="hero-sub">
+    I'm Thabisa Biyela — a passionate IT student turning complex problems into clean, functional software. Currently levelling up in full-stack development and cloud computing.
+  </p>
+  <div class="hero-actions">
+    <a class="btn-primary" href="projects.html">View my projects</a>
+    <a class="btn-ghost" href="#">
+      Download CV
+      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+  <div class="hero-stats">
+    <div><div class="stat-num">12<span>+</span></div><div class="stat-label">Projects built</div></div>
+    <div><div class="stat-num">3<span>rd</span></div><div class="stat-label">Year of study</div></div>
+    <div><div class="stat-num">5<span>+</span></div><div class="stat-label">Technologies</div></div>
+  </div>
+</section>
 
     <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>I am an IT student learning software development and building real-world projects.</p>
-        </section>
+<!-- ABOUT -->
+<section class="about">
+  <div class="about-left">
+    <div class="about-label">About me</div>
+    <h2>Curious mind,<br/>clean code.</h2>
+    <p>I'm an IT student with a passion for building things that actually work — and look good doing it. From databases to front-end interfaces, I love the full picture.</p>
+    <p>When I'm not studying or coding, you'll find me exploring new frameworks, contributing to open-source, or breaking things in a VM just to see what happens.</p>
+    <a class="about-link" href="#">
+      More about me
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+  <div class="about-right">
+    <div class="skill-row">
+      <div class="skill-row-top"><span class="skill-name">Python / Django</span><span class="skill-pct">85%</span></div>
+      <div class="skill-track"><div class="skill-fill" style="width:85%"></div></div>
+    </div>
+    <div class="skill-row">
+      <div class="skill-row-top"><span class="skill-name">JavaScript</span><span class="skill-pct">80%</span></div>
+      <div class="skill-track"><div class="skill-fill" style="width:80%;animation-delay:0.9s"></div></div>
+    </div>
+    <div class="skill-row">
+      <div class="skill-row-top"><span class="skill-name">MYSQL &amp; Databases</span><span class="skill-pct">75%</span></div>
+      <div class="skill-track"><div class="skill-fill" style="width:75%;animation-delay:1s"></div></div>
+    </div>
+    <div class="skill-row">
+      <div class="skill-row-top"><span class="skill-name">Networking &amp; Linux</span><span class="skill-pct">70%</span></div>
+      <div class="skill-track"><div class="skill-fill" style="width:70%;animation-delay:1.1s"></div></div>
+    </div>
+    <div class="skill-row">
+      <div class="skill-row-top"><span class="skill-name">Full-Stack Development (FNB Academy)</span><span class="skill-pct">60%</span></div>
+      <div class="skill-track"><div class="skill-fill" style="width:60%;animation-delay:1.2s"></div></div>
+    </div>
+    <div class="tags">
+      <span class="tag">Git &amp; GitHub</span>
+      <span class="tag">Docker</span>
+      <span class="tag">REST APIs</span>
+      <span class="tag">Agile</span>
+      <span class="tag">UI/UX Basics</span>
+    </div>
+  </div>
+</section>
 
-        <section id="projects">
-            <h2>Projects</h2>
-            <div id="projects-container">
-                <article class="card">
-                    <h3>Project One</h3>
-                    <p>Brief description of project one.</p>
-                </article>
-                <article class="card">
-                    <h3>Project Two</h3>
-                    <p>Brief description of project two.</p>
-                </article>
-                <article class="card">
-                    <h3>Project Three</h3>
-                    <p>Brief description of project three.</p>
-                </article>
+<!-- CHATBOT SECTION -->
+<section class="chatbot-section" id="chatbot">
+  <div class="chatbot-section-label">Meet my assistant</div>
+  <h2>Say hello to <span style="color:var(--accent)">Bug</span></h2>
+  <div class="chatbot-wrapper">
+    <!-- 3D BOT -->
+    <div class="bot-stage">
+      <div class="bot-canvas-wrap" id="botWrap">
+        <div class="bot-3d" id="bot3d">
+          <div class="bot-body" id="botBody">
+            <div class="bot-antenna"></div>
+            <div class="bot-face">
+              <div class="bot-eye" id="eyeL"></div>
+              <div class="bot-eye" id="eyeR"></div>
+              <div class="bot-mouth" id="botMouth"></div>
             </div>
-        </section>
-
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Email: <a href="mailto:biyela.thabisa234@gmail.com">biyela.thabisa234@gmail.com</a></p>
-        </section>
+            <div class="bot-chest">
+              <div class="chest-dot"></div>
+              <div class="chest-dot"></div>
+              <div class="chest-dot"></div>
+            </div>
+            <div class="bot-arm left"></div>
+            <div class="bot-arm right"></div>
+          </div>
+        </div>
+      </div>
+      <p class="bot-status">Bug is <span>online</span></p>
+      <p style="font-size:0.75rem;color:var(--muted);text-align:center;font-family:var(--font-display);letter-spacing:0.04em;">Drag to rotate</p>
+    </div>
+ 
+    <!-- CHAT -->
+    <div class="chat-ui">
+      <div class="chat-header">
+        <div class="chat-avatar">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <div class="chat-header-info">
+          <p>Bug</p>
+          <p>Portfolio Assistant · Online</p>
+        </div>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="msg bot">Hey! I'm Bug, Thabisa's portfolio assistant. Ask me anything about their skills, projects, or availability! 👋</div>
+      </div>
+      <div class="chat-footer">
+        <input class="chat-input" id="chatInput" type="text" placeholder="Ask me anything..." />
+        <button class="chat-send" id="chatSend" aria-label="Send message">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><path d="M22 2L11 13M22 2L15 22 11 13 2 9l20-7z"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
     </main>
 
-    <footer>
-        <div style="max-width:1000px;margin:0 auto;text-align:center;">
-            <small>&copy; <span id="year"></span> Your Name. All rights reserved.</small>
-        </div>
-    </footer>
+<footer>
+  <p>© 2026 Thabisa Biyela. Built with caffeine.</p>
+  <div class="social-links">
+    <a href="https://github.com/biy8thabi" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a href="https://linkedin.com/in/thabisa-biyela" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="mailto:biyela.thabisa234@gmail.com">Email</a>
+  </div>
+</footer>
 
     <script>
         document.getElementById('year').textContent = new Date().getFullYear();
